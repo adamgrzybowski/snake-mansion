@@ -1,0 +1,24 @@
+{
+  "name": "ai-fest-workshop",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "eslint packages/*/src",
+    "typecheck": "tsc --noEmit",
+    "dev:server": "bun --watch packages/server/src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@typescript-eslint/eslint-plugin": "^8.59.2",
+    "@typescript-eslint/parser": "^8.59.2",
+    "concurrently": "^9.2.1",
+    "eslint": "^9",
+    "eslint-plugin-react": "^7.37.5",
+    "prettier": "^3.8.3",
+    "typescript": "^5",
+    "typescript-eslint": "^8.59.2"
+  }
+}
