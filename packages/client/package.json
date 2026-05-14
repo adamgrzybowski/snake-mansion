@@ -1,0 +1,21 @@
+{
+  "name": "@snake/client",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@snake/shared": "workspace:*",
+    "react": "^18",
+    "react-dom": "^18",
+    "zustand": "^5.0.13"
+  },
+  "devDependencies": {
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@vitejs/plugin-react": "^4",
+    "vite": "^5"
+  }
+}
